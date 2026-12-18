@@ -1,53 +1,52 @@
+// Mobile menu
 const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
-
-    menuBtn.addEventListener("click", function () {
-        navLinks.classList.toggle("active");
-
-        const isOpen = navLinks.classList.contains("active");
-        menuBtn.setAttribute("aria-expanded", isOpen);
-    });
-
-    // Close menu after clicking a link
-    document.querySelectorAll(".nav-links a").forEach(link => {
-        link.addEventListener("click", () => {
-            navLinks.classList.remove("active");
-            menuBtn.setAttribute("aria-expanded", "false");
-        });
-    });
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-
-emailjs.init({
-    publicKey: "YOUR_PUBLIC_KEY"
+const navLinks = document.getElementById("navLinks");
+menuBtn.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
 });
+navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+}));
 
-document.getElementById("contact-form")
-.addEventListener("submit", function(event) {
+// Theme toggle (remembers choice)
+const themeBtn = document.getElementById("themeBtn");
+const root = document.documentElement;
+function setTheme(t) {
+    root.setAttribute("data-theme", t);
+    themeBtn.innerHTML = t === "dark" ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+    try { localStorage.setItem("theme", t); } catch (e) { }
+}
+let saved = null;
+try { saved = localStorage.getItem("theme"); } catch (e) { }
+setTheme(saved || "dark");
+themeBtn.addEventListener("click", () => setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark"));
 
-    event.preventDefault();
+// Scroll reveal
+const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
-    const status = document.getElementById("form-status");
-    const button = this.querySelector("button");
-
-    button.disabled = true;
-    button.textContent = "Sending...";
-
-    emailjs.sendForm(
-        "YOUR_SERVICE_ID",
-        "YOUR_TEMPLATE_ID",
-        this
-    )
-    .then(() => {
-        status.textContent = "Message sent successfully!";
-        this.reset();
-    })
-    .catch((error) => {
-        status.textContent = "Message could not be sent. Please try again.";
-        console.error(error);
-    })
-    .finally(() => {
-        button.disabled = false;
-        button.textContent = "Send Message";
+// Active nav link on scroll
+const links = [...navLinks.querySelectorAll("a")];
+const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id));
+        }
     });
+}, { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("section[id]").forEach(s => spy.observe(s));
+
+// Contact form: opens the visitor's email app with the message pre-filled (no setup needed)
+document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const f = new FormData(this);
+    const body = `${f.get("message")}\n\n— ${f.get("name")} (${f.get("email")})`;
+    window.location.href = "mailto:arunapatil111987@gmail.com?subject=" +
+        encodeURIComponent(f.get("subject")) + "&body=" + encodeURIComponent(body);
+    document.getElementById("form-status").textContent = "Opening your email app…";
+    this.reset();
 });
