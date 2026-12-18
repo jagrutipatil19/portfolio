@@ -1,276 +1,295 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>jagrutipatil's portfolio</title>
-</head>
-<body>
+    <title>Jagruti Patil | AI & Data Science Student</title>
+    <meta name="description" content="Portfolio of Jagruti Patil, AI & Data Science engineering student.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
     <header>
-    <div class="logo">Jagruti.</div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-</nav>
-</header>
-
-<!-- HOME SECTION -->
-<section class="home" id="home">
-
-    <div class="home-content">
-        <h3>Hello, I'm</h3>
-        <h1>Jagruti <span class="highlight">Patil</span></h1>
-        <h2>AI & Data Science <span class="highlight">Student</span></h2>
-
-        <p>
-            I am a second-year Artificial Intelligence and Data Science
-            engineering student passionate about technology, programming,
-            artificial intelligence and problem-solving.
-            I love learning new technologies and building creative projects.
-        </p>
-
-        <a href="#about" class="btn">Explore My Portfolio</a>
-        <a href="resume/Patil_Jagruti.pdf"
-   class="btn"
-   download="Jagruti_Patil_Resume.pdf">
-
-   <i class="fas fa-download"></i>
-   Download Resume
-
-</a>
-
-        <div class="socials">
-          
-            <a href="https://github.com/jagrutipatil19" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/jagruti-patil-1838a040b/" target="_blank">
-                <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="mailto:arunapatil111987@gmail.com">
-                <i class="fas fa-envelope"></i>
-            </a>
-            
+        <a href="#home" class="logo">Jagruti.</a>
+        <div class="header-actions">
+            <nav id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><i
+                    class="fas fa-bars"></i></button>
         </div>
-    </div>
+    </header>
 
-   <div class="profile-circle">
-    <img src="image/jagruti.jpg"jagrutipatil">
-</div>
-
-</section>
-
-<!-- ABOUT SECTION -->
-<section id="about">
-    <h2 class="section-title">About <span>Me</span></h2>
-
-    <div class="about-content">
-        <p>
-            I am Jagruti Ganesh Patil, currently pursuing my second year
-            of Artificial Intelligence and Data Science Engineering.
-
-            I am enthusiastic about exploring the world of AI, data science,
-            web development and software engineering.
-
-            I believe in continuous learning, improving my coding skills
-            and gaining practical experience through projects.
-
-            My goal is to become a skilled technology professional
-            and contribute to innovative solutions.
-
-            Corrently working as technical member at Akastuki Coading club.
-        </p>
-    </div>
-</section>
-
-<!-- SKILLS SECTION -->
-<section id="skills">
-    <h2 class="section-title">My <span>Skills</span></h2>
-
-    <div class="skills-container">
-
-        <div class="skill-card">
-            <i class="fab fa-html5"></i>
-            <h3>HTML</h3>
-            <p>Building structured and semantic web pages.</p>
-        </div>
-
-        <div class="skill-card">
-            <i class="fab fa-css3-alt"></i>
-            <h3>CSS</h3>
-            <p>Designing attractive and responsive websites.</p>
-        </div>
-
-        <div class="skill-card">
-            <i class="fab fa-js"></i>
-            <h3>JavaScript</h3>
-            <p>Learning interactive web development.</p>
-        </div>
-
-        <div class="skill-card">
-            <i class="fas fa-code"></i>
-            <h3>C Programming</h3>
-            <p>Understanding programming fundamentals and logic.</p>
-        </div>
-
-        <div class="skill-card">
-            <i class="fab fa-python"></i>
-            <h3>Python</h3>
-            <p>Exploring programming and AI applications.</p>
-        </div>
-
-        <div class="skill-card">
-            <i class="fas fa-database"></i>
-            <h3>DBMS</h3>
-            <p>Learning database concepts and SQL.</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- EDUCATION SECTION -->
-<section id="education">
-    <h2 class="section-title">My <span>Education</span></h2>
-
-    <div class="education-card">
-        <i class="fas fa-graduation-cap"
-           style="font-size:40px;color:#a78bfa;margin-bottom:15px;"></i>
-
-        <h3>Bachelor of Engineering</h3>
-        <p>Artificial Intelligence and Data Science</p>
-        <p>R. C. Patel Institute of Technology, Shirpur</p>
-        <p>Currently in Second Year</p>
-    </div>
-</section>
-
-<!-- PROJECTS SECTION -->
-<section id="projects">
-    <h2 class="section-title">My <span>Projects</span></h2>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-            <img src="image/childshield.png" alt="childshield">
-           <div class="project-info">
-            <h3>ChildShield</h3>
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-content reveal">
+            <h3>Hello, I'm</h3>
+            <h1>Jagruti <span class="accent">Patil</span></h1>
+            <h2>AI & Data Science <span class="accent">Student</span></h2>
             <p>
-                A child safety and awareness website designed
-                to spread awareness and provide a platform
-                for reporting child safety concerns.
+                I am a second-year Artificial Intelligence and Data Science engineering
+                student passionate about technology, programming, AI and problem-solving.
+                I love learning new technologies and building creative projects.
             </p>
-            <a href="https://childshield-lovat.vercel.app/"
-               target="_blank">View Project →</a>
+            <div class="cta">
+                <a href="#projects" class="btn primary">Explore My Work</a>
+                <a href="resume/Patil_Jagruti.pdf" class="btn" download="Jagruti_Patil_Resume.pdf">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+            <div class="socials">
+                <a href="https://github.com/jagrutipatil19" target="_blank" rel="noopener" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/jagruti-patil-1838a040b/" target="_blank" rel="noopener"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:arunapatil111987@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.codechef.com/users/rcpit251104038" target="_blank" rel="noopener"
+                    aria-label="CodeChef"><i class="fas fa-code"></i></a>
             </div>
         </div>
-             <div class="project-card">
-                <img src="image/coldmailer.png" alt="cold-mailer">
-            <div class="project-info">
-            <h3>cold-mailer</h3>
-            <p>
-              A backend which is envent for the job applicent
-              to send cold mails to the company for thire
-              job refrance by meraging AI in it.
-            </p>
-            <a href="https://cold-mailer-indol.vercel.app/"
-               target="_blank">View Project →</a>
-               </div>
+
+        <div class="profile-wrap reveal">
+            <div class="profile-circle">
+                <img src="image/jagruti.jpg" alt="Jagruti Patil">
+            </div>
         </div>
-        <div class="project-card">
-            <img src="image/github.png" alt="github">
-           <div class="project-info">
-            <h3>Web Development</h3>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="card about-content reveal">
             <p>
-                Practicing frontend development using HTML,
-                CSS and JavaScript by creating responsive
-                and interactive websites.
+                I am Jagruti Ganesh Patil, currently pursuing my second year of
+                Artificial Intelligence and Data Science Engineering.
             </p>
-            <a href="https://github.com/jagrutipatil19"
-               target="_blank">GitHub →</a>
-               </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-info">
-            <h3>AI & Data Science</h3>
             <p>
-                Exploring artificial intelligence, data analysis
-                and machine learning through academic learning
-                and practical experiments.
+                I am enthusiastic about exploring AI, data science, web development and
+                software engineering. I believe in continuous learning, improving my coding
+                skills and gaining practical experience through projects.
             </p>
-            <a href="https://github.com/jagrutipatil19"
-               target="_blank">GitHub →</a>
-               </div>
+            <p>
+                My goal is to become a skilled technology professional and contribute to
+                innovative solutions. I am currently a technical member of the Akatsuki Coding Club.
+            </p>
+            <div class="stats">
+                <div class="stat"><b>7.6</b><small>CGPA (till Sem 2)</small></div>
+                <div class="stat"><b>2+</b><small>Live Projects</small></div>
+                <div class="stat"><b>2029</b><small>Graduating</small></div>
+            </div>
         </div>
+    </section>
 
-    </div>
-</section>
-<!-- contact-form -->
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Have a question or opportunity?</p>
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <h3>HTML</h3>
+                <p>Building structured, semantic web pages.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                <h3>CSS</h3>
+                <p>Designing attractive, responsive websites.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                <h3>JavaScript</h3>
+                <p>Creating interactive web experiences.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <h3>C Programming</h3>
+                <p>Programming fundamentals and logic.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <h3>Java</h3>
+                <p>Object-oriented programming concepts.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <h3>Python</h3>
+                <p>Exploring programming and AI applications.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h3>MySQL</h3>
+                <p>Database concepts and SQL queries.</p>
+            </div>
+            <div class="card skill-card reveal">
+                <div class="skill-icon"><i class="fas fa-leaf"></i></div>
+                <h3>MongoDB</h3>
+                <p>Working with NoSQL databases.</p>
+            </div>
+        </div>
+    </section>
 
-    <form id="contact-form">
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2 class="section-title reveal">My <span>Education</span></h2>
+        <div class="timeline">
+            <div class="card edu-card reveal">
+                <div class="skill-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div>
+                    <h3>B.Tech: Artificial Intelligence & Data Science</h3>
+                    <div class="meta">Sep 2025 – May 2029</div>
+                    <p>R. C. Patel Institute of Technology, Shirpur</p>
+                    <span class="badge">CGPA 7.6 / 10 (till Sem 2)</span>
+                </div>
+            </div>
+            <div class="card edu-card reveal">
+                <div class="skill-icon"><i class="fas fa-book-open"></i></div>
+                <div>
+                    <h3>HSC (XII)</h3>
+                    <div class="meta">Sep 2023 – May 2025</div>
+                    <p>Pratap College, Amalner</p>
+                    <span class="badge">69%</span>
+                </div>
+            </div>
+            <div class="card edu-card reveal">
+                <div class="skill-icon"><i class="fas fa-school"></i></div>
+                <div>
+                    <h3>SSC (X)</h3>
+                    <div class="meta">Sep 2022 – May 2023</div>
+                    <p>D. R. Kanya School, Amalner</p>
+                    <span class="badge">86.80%</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <input type="text" name="name"
-               placeholder="Your Name" required>
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2 class="section-title reveal">My <span>Projects</span></h2>
+        <div class="projects-container">
 
-        <input type="email" name="email"
-               placeholder="Your Email" required>
+            <div class="card project-card reveal">
+                <div class="project-thumb"><img src="image/childshield.png" alt="ChildShield website"
+                        onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'fas fa-shield-halved'}))">
+                </div>
+                <div class="project-info">
+                    <h3>ChildShield</h3>
+                    <p>A web platform spreading awareness about child safety and trafficking, helping users report
+                        concerns and find information.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Supabase</span></div>
+                    <a class="btn" href="https://childshield-lovat.vercel.app/" target="_blank" rel="noopener">View
+                        Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
 
-        <input type="text" name="subject"
-               placeholder="Subject" required>
+            <div class="card project-card reveal">
+                <div class="project-thumb"><img src="image/coldmailer.png" alt="ColdMailer"
+                        onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'fas fa-envelope-open-text'}))">
+                </div>
+                <div class="project-info">
+                    <h3>ColdMailer</h3>
+                    <p>Write one cold email or personalise hundreds from a CSV, then send them straight from the
+                        browser. AI helps job applicants reach out to companies for referrals.</p>
+                    <div class="tags"><span>Node.js</span><span>JWT</span><span>AI</span></div>
+                    <a class="btn" href="https://cold-mailer-indol.vercel.app/" target="_blank" rel="noopener">View
+                        Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
 
-        <textarea name="message"
-                  placeholder="Your Message"
-                  rows="6" required></textarea>
+            <div class="card project-card reveal">
+                <div class="project-thumb"><img src="image/github.png" alt="GitHub"
+                        onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'fab fa-github'}))">
+                </div>
+                <div class="project-info">
+                    <h3>Web Development</h3>
+                    <p>Practicing frontend development with HTML, CSS and JavaScript by building responsive, interactive
+                        websites.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a class="btn" href="https://github.com/jagrutipatil19" target="_blank" rel="noopener">GitHub <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
 
-        <button type="submit">Send Message</button>
+            <!-- <div class="card project-card reveal">
+                <div class="project-thumb"><i class="fas fa-brain"></i></div>
+                <div class="project-info">
+                    <h3>AI & Data Science</h3>
+                    <p>Exploring artificial intelligence, data analysis and machine learning through coursework and
+                        practical experiments.</p>
+                    <div class="tags"><span>Python</span><span>ML</span><span>Data Analysis</span></div>
+                    <a class="btn" href="https://github.com/jagrutipatil19" target="_blank" rel="noopener">GitHub <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div> -->
+        </div>
+    </section>
 
-        <p id="form-status"></p>
-    </form>
-</section>
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements">
+        <h2 class="section-title reveal">My <span>Achievements</span></h2>
+        <div class="ach-grid">
+            <div class="card ach reveal">
+                <div class="skill-icon"><i class="fas fa-users"></i></div>
+                <p>Technical Member, The Akatsuki Coding Club</p>
+            </div>
+            <div class="card ach reveal">
+                <div class="skill-icon"><i class="fas fa-certificate"></i></div>
+                <p>Website Development Certification (Intra-college, Weboween)</p>
+            </div>
+        </div>
+    </section>
 
-<!-- CONTACT SECTION -->
-<section id="contact">
-    <h2 class="section-title">Contact <span>Me</span></h2>
-
-    <div class="contact-content">
-        <p>Let's connect and learn something new together!</p>
-
-        <p>
-            <i class="fas fa-envelope"></i>
-            <a href="mailto:arunapatil111987@gmail.com">
-                Mail me
-            </a>
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2 class="section-title reveal">Contact <span>Me</span></h2>
+        <p class="section-sub reveal">Have a question or opportunity? Let's connect and learn something new together!
         </p>
 
-        <p>
-            <i class="fab fa-github"></i>
-            <a href="https://github.com/jagrutipatil19"
-               target="_blank">GitHub</a>
-        </p>
+        <div class="contact-wrap">
+            <div class="card contact-info reveal">
+                <h3>Get in touch</h3>
+                <p>I usually reply within a day or two.</p>
+                <div class="contact-row"><i class="fas fa-envelope"></i><a
+                        href="mailto:arunapatil111987@gmail.com">arunapatil111987@gmail.com</a></div>
+                <div class="contact-row"><i class="fab fa-github"></i><a href="https://github.com/jagrutipatil19"
+                        target="_blank" rel="noopener">GitHub</a></div>
+                <div class="contact-row"><i class="fab fa-linkedin-in"></i><a
+                        href="https://www.linkedin.com/in/jagruti-patil-1838a040b/" target="_blank"
+                        rel="noopener">LinkedIn</a></div>
+                <div class="contact-row"><i class="fas fa-code"></i><a
+                        href="https://www.codechef.com/users/rcpit251104038" target="_blank" rel="noopener">CodeChef</a>
+                </div>
+            </div>
 
-        <p>
-            <i class="fab fa-linkedin"></i>
-            <a href="https://www.linkedin.com/in/jagruti-patil-1838a040b/"
-               target="_blank">LinkedIn</a>
-        </p>
+            <form id="contact-form" class="card reveal">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn primary" style="justify-content:center"><i
+                        class="fas fa-paper-plane"></i> Send Message</button>
+                <p id="form-status"></p>
+            </form>
+        </div>
+    </section>
 
-        <p>
-    <i class="fab fab-codechef"></i>
-    <a href="https://www.codechef.com/users/rcpit251104038"
-        target="_blank">CodeChef</a>
-        </p>
-    </div>
-</section>
-<script src="index.js"></script>
+    <footer>
+        <p>© 2026 Jagruti Patil | AI & Data Science Student</p>
+        <p>Designed with ❤️ and passion for technology.</p>
+    </footer>
+
+    <script src="index.js"></script>
 </body>
+
 </html>
